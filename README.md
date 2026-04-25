@@ -17,7 +17,7 @@ This binary module hooks the heaviest parts of Garry's Mod (entity thinking, net
 
 ### Installation (30 seconds)
 1. Download the latest release for your OS
-2. Put `gmsv_mentol_win32.dll` (or linux version) into `garrysmod/lua/bin/`
+2. Put `gmsv_mentol_win64.dll` (or linux version) into `garrysmod/lua/bin/`
 3. Restart server
 4. Type `mentol_status` in console — you should see green stats
 
